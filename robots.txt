@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://iiebadshah.github.io/secure-sight-surveillance/sitemap.xml
+Sitemap: https://secure-sight.github.io/secure-sight-surveillance/sitemap.xml
