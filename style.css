@@ -105,9 +105,9 @@ nav.main a[aria-current="page"]{color:var(--blue-d);background:#E8F0FE}
 /* Floating UI tiles over the hero monitor (Bravo-style layered depth) */
 .ftile{position:absolute;z-index:4;width:52px;height:52px;border-radius:16px;background:#fff;box-shadow:0 14px 30px rgba(10,22,40,.22);display:flex;align-items:center;justify-content:center;animation:floaty 6s ease-in-out infinite}
 .ftile svg{width:26px;height:26px;stroke:var(--blue-d);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.ftile.t1{top:-18px;left:-8px;transform:rotate(-8deg)}
-.ftile.t2{top:38%;right:-22px;transform:rotate(7deg);animation-delay:1.4s}
-.ftile.t3{bottom:64px;left:-20px;transform:rotate(-5deg);animation-delay:2.6s}
+.ftile.t1{top:-14px;left:4px;transform:rotate(-8deg)}
+.ftile.t2{top:38%;right:4px;transform:rotate(7deg);animation-delay:1.4s}
+.ftile.t3{bottom:70px;left:4px;transform:rotate(-5deg);animation-delay:2.6s}
 @keyframes floaty{0%,100%{translate:0 0}50%{translate:0 -9px}}
 
 /* ---------- Stats ---------- */
@@ -291,8 +291,8 @@ footer.site .brand .bname small{color:#7E93AB}
   .foot-grid{grid-template-columns:1fr}
   .fab{font-size:.85rem;padding:11px 15px}
   .fab-mail{display:none}
-  .ftile.t2{right:-6px}
-  .ftile.t3{left:-6px}
+  .ftile.t2{right:4px}
+  .ftile.t3{left:4px}
   .acc-head{padding:20px}
   .acc-head .acc-title{font-size:1.12rem}
   .acc-body{padding:0 20px 20px}
