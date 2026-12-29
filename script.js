@@ -40,6 +40,25 @@
     }
   }
 
+  /* Services accordion: one open at a time (Bravo-style) */
+  var heads = document.querySelectorAll(".acc-head");
+  heads.forEach(function (head) {
+    head.addEventListener("click", function () {
+      var row = head.closest(".acc-row");
+      var wasOpen = row.classList.contains("open");
+      document.querySelectorAll(".acc-row.open").forEach(function (r) {
+        r.classList.remove("open");
+        var b = r.querySelector(".acc-head");
+        if (b) { b.setAttribute("aria-expanded", "false"); var p = b.querySelector(".acc-plus"); if (p) p.textContent = "+"; }
+      });
+      if (!wasOpen) {
+        row.classList.add("open");
+        head.setAttribute("aria-expanded", "true");
+        var plus = head.querySelector(".acc-plus"); if (plus) plus.textContent = "–";
+      }
+    });
+  });
+
   /* Fast reveal: elements are visible by default in CSS when JS is off;
      with JS on, .reveal starts hidden and fades in quickly (max 0.45s). */
   var revealEls = document.querySelectorAll(".reveal");
