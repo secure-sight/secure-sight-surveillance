@@ -107,7 +107,7 @@ nav.main a[aria-current="page"]{color:var(--blue-d);background:#E8F0FE}
 .ftile svg{width:26px;height:26px;stroke:var(--blue-d);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .ftile.t1{top:-14px;left:4px;transform:rotate(-8deg)}
 .ftile.t2{top:38%;right:4px;transform:rotate(7deg);animation-delay:1.4s}
-.ftile.t3{bottom:70px;left:4px;transform:rotate(-5deg);animation-delay:2.6s}
+.ftile.t3{top:20%;left:4px;transform:rotate(-5deg);animation-delay:2.6s}
 @keyframes floaty{0%,100%{translate:0 0}50%{translate:0 -9px}}
 
 /* ---------- Stats ---------- */
