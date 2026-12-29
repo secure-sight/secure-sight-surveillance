@@ -62,6 +62,20 @@ All three are in the footer ("Follow us") and in the `sameAs` array of the
 ProfessionalService JSON-LD on all 12 pages. Facebook and Instagram already link back
 to the Secure Sight site.
 
+## Audit pass — 2026-12-29 (after first deploy)
+- favicon.svg link added to all 12 pages (was homepage-only); hreflang
+  x-default + en-us + en-gb added to all 12 pages; sitemap homepage entry
+  now uses the canonical root URL instead of index.html.
+- Homepage: new "What is Secure Sight Surveillance?" at-a-glance summary,
+  "What happens when we spot an intruder?" timeline, and "What happens after
+  you message us?" 3-step section. Offices card now links to the
+  construction-sites page (which covers offices & car parks), not warehouses.
+- Mobile fix: "Book a free demo" now appears inside the mobile menu
+  (it was hidden on phones); the floating WhatsApp button stays. The hero
+  alert card is now anchored to the monitor frame with position:relative.
+- Restaurants & Hotels page title now carries the "| Secure Sight" brand
+  suffix like the other pages.
+
 ## Deploy (GitHub repo: secure-sight/secure-sight-surveillance)
 Upload / replace these files in the repo root (keep the existing
 `logo.webp`, `hero.mp4`, `v1.mp4`–`v5.mp4`, `hero-poster.jpg` and the 4
@@ -72,7 +86,8 @@ not replaced):
   cctv-monitoring-for-gas-stations.html, cctv-monitoring-for-restaurants-hotels.html,
   virtual-security-guard.html, cctv-monitoring-for-construction-sites.html,
   how-much-does-cctv-monitoring-cost.html, cctv-installation-and-monitoring.html,
-  blog.html, style.css, script.js, sitemap.xml, robots.txt, README-DEPLOY.md
+  blog.html, style.css, script.js, sitemap.xml, robots.txt, README-DEPLOY.md,
+  favicon.svg (added 2026-12-29 for Google favicon + official site name)
   (KEYWORDS.md is reference only — do NOT upload it to the site.)
 Do NOT upload `orig-index.html`, `orig-style.css`, `orig-blog.html` — they
 are the old source files kept only for reference and are not part of the site.
